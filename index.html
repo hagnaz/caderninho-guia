@@ -11,67 +11,82 @@ button{font:inherit;font-weight:700;background:#ff7a59;color:#fff;border:0;borde
 .suave{color:#777;font-size:.9rem}
 </style></head><body>
 <h1>Caderninho: guia de testes</h1>
-<p>São seis testes curtos, com dados de demonstração. Marque cada um ao terminar e anote o que estranhar.</p>
+<p>São oito testes curtos, com dados de demonstração. Marque cada um ao terminar e anote o que estranhar.</p>
 <h2>Antes de começar</h2>
 <p>O app abre pelo link que o Vinicius te passou, entrando com a sua conta Google. No iPad, use Compartilhar e depois Adicionar à Tela de Início.</p>
-<ul><li>Use só as crianças de demonstração (Lia, Caio e Maya). Não cadastre criança de verdade nesta etapa.</li>
+<ul><li>Use só as crianças de demonstração (Lia, Caio e Maya). Não cadastre criança de verdade nesta etapa. Nomes, telefones e observações de teste também devem ser inventados.</li>
 <li>Se alguma coisa der erro, tire um print da tela inteira e anote o horário.</li>
 <li>Se o app parecer parado, recarregue a página uma vez antes de reclamar dele.</li></ul>
 
-<h2>Teste 1: anotar em menos de 10 segundos</h2>
+<h2>Teste 1: Primeiros passos</h2>
+<p>Se o app já te mostrou essa tela, confira os dados em Ajustes, em "Escola e turma".</p>
+<ol><li>Preencha o nome da escola, a série ou turma e o turno (manhã, tarde ou integral). Os três são obrigatórios. Use nomes inventados nesta etapa.</li>
+<li>Toque em Salvar. O app deve ir para a tela Hoje.</li>
+<li>Em Ajustes, mude o turno, salve e confira se mudou.</li></ol>
+<p class="ok">Passou se a tela não voltou a aparecer depois de salvar e os dados ficaram em Ajustes. "Preencher depois" também funciona, mas a tela volta a ser oferecida.</p>
+
+<h2>Teste 2: anotar em menos de 10 segundos</h2>
 <ol><li>Na tela Hoje, toque no botão redondo com o sinal de mais (marcado de vermelho no print).</li>
 <li>Escolha a criança pelo bichinho, o tipo de anotação e escreva uma frase.</li>
 <li>Toque em Anotar. Deve aparecer o aviso "Anotado!".</li></ol>
 <img src="img/1-hoje.png" alt="Tela Hoje"><img src="img/2-nova-anotacao.png" alt="Nova anotação">
 <p class="ok">Passou se levou menos de 10 segundos e a criança ganhou o visto verde na tela Hoje.</p>
 
-<h2>Teste 2: ver as anotações</h2>
+<h2>Teste 3: ver as anotações</h2>
 <ol><li>Na tela Crianças, toque em <b>📝 Ver anotações</b> na criança em que você anotou. A anotação deve aparecer, com a data e o tipo.</li>
 <li>Na tela Hoje, toque na bolinha da criança: deve abrir Crianças já com as anotações dela.</li></ol>
 <p class="ok">Passou se você achou a anotação que acabou de fazer, sem ajuda.</p>
 
-<h2>Teste 3: propostas, lembretes e semana</h2>
+<h2>Teste 4: ficha da criança e aniversários</h2>
+<ol><li>Na tela Crianças, abra a ficha de uma criança de demonstração.</li>
+<li>Preencha a data de nascimento (use uma que caia nos próximos 7 dias), um responsável com parentesco e telefone inventado, e uma observação. Toque em Salvar.</li>
+<li>Reabra a ficha: tudo deve estar lá. O telefone deve ter os botões de ligar e de WhatsApp.</li>
+<li>Na tela Hoje, em Lembretes, deve aparecer o aniversário. Na tela Semana, no dia certo.</li></ol>
+<p class="ok">Passou se os dados voltaram ao reabrir e o aniversário apareceu em Hoje e em Semana. Telefone e observações ficam só no seu Drive: nunca vão para a IA nem para o relatório.</p>
+
+<h2>Teste 5: propostas, lembretes e semana</h2>
 <ol><li>Na tela Hoje, role até "Nova proposta", escreva um nome (por exemplo, Roda de música) e toque em Salvar proposta. Ela deve aparecer num cartão colorido.</li>
 <li>Em "Novo lembrete", escolha uma data, escreva um título e toque em Criar lembrete.</li>
 <li>Abra o Google Agenda e procure a agenda chamada Caderninho: o lembrete deve estar nela.</li>
 <li>Toque em Semana no menu: a proposta deve aparecer no dia certo.</li></ol>
 <p class="ok">Passou se a proposta e o lembrete aparecem onde descrito e você entendeu o que cada botão faz sem ajuda.</p>
 
-<h2>Teste 4: relatório e rascunho de e-mail</h2>
+<h2>Teste 6: relatório, pasta no Drive e rascunho de e-mail</h2>
 <p>Antes, em Ajustes, escreva o e-mail da assistente (para o teste pode ser o seu próprio) e salve.</p>
 <ol><li>Toque em Relatórios.</li>
 <li>Em uma criança de demonstração, toque em Gerar rascunho e espere (pode levar um minuto). Aparece o botão Abrir Doc. <b>Se aparecer uma mensagem de erro, copie o texto exato e mande pro Vinicius.</b></li>
+<li>No Drive, confira a pasta <b>Caderninho / ano / escola / série - turno / criança</b>: o Doc deve estar dentro dela. Se você gerar de novo, o mesmo Doc é atualizado, sem criar outro.</li>
 <li>Abra o Doc e leia com atenção: o tom parece com o seu? Algo foi inventado ou está errado? O nome da criança está certo?</li>
 <li>Se estiver bom, volte ao app e toque em Marcar revisado.</li>
 <li>Toque em Criar rascunho de e-mail. No Gmail, em Rascunhos, deve estar um e-mail para a assistente com o PDF anexo. Não envie.</li></ol>
 <img src="img/3-relatorios.png" alt="Relatórios">
 <p class="ok">Passou se o texto é usável com poucos ajustes e o e-mail aparece só como rascunho. O app nunca envia e-mail sozinho.</p>
 
-<h2>Teste 5: reunião pelo texto do celular</h2>
+<h2>Teste 7: reunião pelo texto do celular</h2>
 <ol><li>No S25 FE, abra o Gravador e grave uns 5 minutos de uma conversa de teste. Use nomes inventados e nenhuma criança de verdade.</li>
 <li>Abra a gravação e toque em Transcrever. Leia: o texto é parecido com o que foi dito? Anote o que errou.</li>
-<li>Compartilhe a transcrição como texto ou arquivo e salve no Google Drive, na pasta "Caderninho - Gravações" (o Vinicius passa o link da pasta).</li>
+<li>Compartilhe <b>só a transcrição, em texto</b>, e salve no Google Drive, na pasta "Caderninho - Gravações" (o Vinicius passa o link da pasta). <b>Não envie o áudio</b>: por privacidade o app ignora áudio e mostra o aviso "Áudio ignorado".</li>
 <li>No computador, abra o editor do Apps Script (o link está com o Vinicius), escolha a função <code>gatilho_processarGravacoes</code> no seletor e clique em Executar, como no print. Repita duas ou três vezes, com cerca de 30 segundos entre elas.</li>
 <li>No app, abra Reuniões. O resumo deve aparecer. Marque um item que tenha data e toque em Criar lembretes dos marcados.</li></ol>
 <img src="img/5-editor-apps-script.png" alt="Editor do Apps Script"><img src="img/4-reunioes.png" alt="Reuniões">
-<p class="ok">Passou se o resumo reflete a conversa, os nomes inventados aparecem certos e o lembrete chega na agenda Caderninho. Item sem data não vira lembrete, e isso é esperado.</p>
+<p class="ok">Passou se o resumo reflete a conversa, o aviso de áudio aparece se você deixou algum na pasta, os nomes inventados aparecem certos e o lembrete chega na agenda Caderninho. Item sem data não vira lembrete, e isso é esperado.</p>
 
-<h2>Teste 6: acesso com outra conta</h2>
+<h2>Teste 8: acesso com outra conta</h2>
 <ol><li>Numa janela anônima, abra o link do app e entre com uma conta que não seja a sua.</li>
 <li>Deve aparecer o aviso de que a conta não tem acesso, sem tela de erro estranha.</li>
-<li>Peça ao Vinicius para tentar abrir a planilha e a pasta de gravações: ele não deve conseguir.</li></ol>
-<p class="ok">Passou se só a sua conta entra e o Vinicius não vê nada das crianças.</p>
+<li>O Vinicius já conferiu que a planilha e a pasta de gravações pedem acesso para a conta dele. Só você abre.</li></ol>
+<p class="ok">Passou se só a sua conta entra e outra conta não vê nada das crianças.</p>
 
 <h2>Como contar o que você achou</h2>
 <p>Escreva curto em cada teste e toque em <b>Copiar resumo</b>. Depois cole numa mensagem pro Vinicius. Fica salvo neste aparelho.</p>
 <div id="f"></div><button id="cp">Copiar resumo</button> <span id="m" class="suave"></span>
 <script>
-var T=['1. Anotar','2. Ver as anotações','3. Propostas, lembretes e semana','4. Relatório e e-mail','5. Reunião pelo texto','6. Acesso'];
-var d=JSON.parse(localStorage.getItem('cad')||'{}'),f=document.getElementById('f');
+var T=['1. Primeiros passos','2. Anotar','3. Ver as anotações','4. Ficha e aniversários','5. Propostas, lembretes e semana','6. Relatório, pasta e e-mail','7. Reunião pelo texto','8. Acesso'];
+var d=JSON.parse(localStorage.getItem('cad2')||'{}'),f=document.getElementById('f');
 T.forEach(function(t,i){var l=document.createElement('label');l.className='t';
  l.innerHTML='<input type="checkbox"> '+t+' passou?';var c=l.firstChild;c.checked=!!(d[i]&&d[i].ok);
  var a=document.createElement('textarea');a.placeholder='O que estranhou ou faltou';a.value=(d[i]&&d[i].n)||'';
- function s(){d[i]={ok:c.checked,n:a.value};localStorage.setItem('cad',JSON.stringify(d));}
+ function s(){d[i]={ok:c.checked,n:a.value};localStorage.setItem('cad2',JSON.stringify(d));}
  c.onchange=s;a.oninput=s;f.appendChild(l);f.appendChild(a);});
 document.getElementById('cp').onclick=function(){
  var r=T.map(function(t,i){var x=d[i]||{};return t+': '+(x.ok?'passou':'não marcado')+(x.n?' | '+x.n:'');}).join('\n');
